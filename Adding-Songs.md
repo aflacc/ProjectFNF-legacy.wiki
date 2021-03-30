@@ -8,3 +8,11 @@ To create a new song in your files, head to `\ProjectFNF\assets\songs\`, this fo
 
 ### Adding the charts
 Once you have the sound files for the song, head back to `\assets\` and then head to `\preload\data\` where you will find a bunch of folders just like in the songs folder. Each of these folders should contain 3 files, `song.json`, `song-easy.json` and `song-hard.json`. Note that "song" should also be the name of the folder, so Philly would have `philly-easy.json`, `philly.json`, and `philly-hard.json`. Create a new folder with the same name as you set in the songs folder, and then create 3 files named `song.json`, `song-easy.json` and `song-hard.json`. Make sure to change "song" to the folder name or else it will not work!
+
+### Setting up the .jsons
+
+#### Option #1
+Open each of the .jsons, and then inside of them paste a json from another chart in the files. You can then edit this chart via the Debug Menu in game.
+
+#### Option #2
+If you already have a .json chart setup for your song, you can simply replace the jsons with this one. Make sure you set the song to the correct song name as well!
