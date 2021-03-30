@@ -18,4 +18,7 @@ Open each of the .jsons, and then inside of them paste a json from another chart
 If you already have a .json chart setup for your song, you can simply replace the jsons with this one. Make sure you set the song to the correct song name as well!
 
 ### Adding the song to the freeplay menu
-Once you have your song charts finished, head over to `\ProjectFNF\source\` and then open `FreeplayState.hx`. This is the State that creates the whole Freeplay menu.
+Once you have your song charts finished, head over to `\ProjectFNF\source\` and then open `FreeplayState.hx`. This is the State that creates the whole Freeplay menu. Scroll down to line 82 and then remove the two // at the start of the line so to give it functionality. Line 82 should be the following:
+```hx
+// addWeek(['songname'],7,['characters']); If you wanna add stages that ignore the Weeks and unlocks
+```
