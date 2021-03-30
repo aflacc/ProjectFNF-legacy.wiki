@@ -1,0 +1,1 @@
+To create a new song in your files, head to `\ProjectFNF\assets\songs\`
