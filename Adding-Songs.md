@@ -22,3 +22,14 @@ Once you have your song charts finished, head over to `\ProjectFNF\source\` and 
 ```hx
 // addWeek(['songname'],7,['characters']); If you wanna add stages that ignore the Weeks and unlocks
 ```
+Where it says "songname", change this to the name of your song. This time you can use capitalization, but make sure to still use "-" instead of a space. Where it says "characters", simply replace it with the name of one of the characters in the game, this can be but is not limited to:
+```
+bf
+gf
+dad
+spooky
+pico
+mom
+monster
+senpai
+```
