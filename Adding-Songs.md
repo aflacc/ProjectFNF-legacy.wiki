@@ -7,4 +7,4 @@ To create a new song in your files, head to `\ProjectFNF\assets\songs\`, this fo
  Once you have this folder created, make sure you have your song audio. This must be in the `.ogg` format, and you can convert other file types to .ogg in many ways, but it is reccomended to use [Audacity](https://www.audacityteam.org/), which is a free Audio recording and Editing software. The background music should be named "Inst.ogg" and Vocals should be "Voices.ogg", however the voices are optional.
 
 ### Adding the charts
-Once you have the sound files for the song, head back to 
+Once you have the sound files for the song, head back to `\assets\` and then head to `\preload\data\` where you will find a bunch of folders just like in the songs folder. Each of these folders should contain 3 files, `song.json`, `song-easy.json` and `song-hard.json`. Note that "song" should also be the name of the folder, so Philly would have `philly-easy.json`, `philly.json`, and `philly-hard.json`.
