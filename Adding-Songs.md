@@ -16,3 +16,6 @@ Open each of the .jsons, and then inside of them paste a json from another chart
 
 #### Option #2
 If you already have a .json chart setup for your song, you can simply replace the jsons with this one. Make sure you set the song to the correct song name as well!
+
+### Adding the song to the freeplay menu
+Once you have your song charts finished, head over to `\ProjectFNF\source\` and then open `FreeplayState.hx`. This is the State that creates the whole Freeplay menu.
