@@ -33,4 +33,5 @@ mom
 monster
 senpai
 ```
+_Basically you can use any characters in the files and code for this, as long as it has a icon_
 This value that you will set basically takes the icon of that character from `IconGrid.png` and puts it right next to the song in the freeplay list. If you don't want a icon, just leave this blank. To add more levels to this line, add ,'songname' to the end of the other song name and if you want that to have a different icon, simply add a comma and then write another characters name in quotes.
