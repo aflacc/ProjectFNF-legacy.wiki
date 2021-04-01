@@ -13,7 +13,8 @@ ProjectFNF has a configuration file that will be functional in `v0.1-c`. This co
 `0` - No custom Healthbar\
 `1` - Boyfriend side only Colors\
 `2` - Dad side only Colors\
-`3` - No Color
+`3` - No Color\
+`enemyNoteFix` (Bool) - This basically fixes the second characters notes not lighting up and actually looks really good
 
 
 
