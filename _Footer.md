@@ -1,4 +1,3 @@
 
-***<center>
 [Home](https://github.com/aflacc/ProjectFNF/wiki) - [Setup](https://github.com/aflacc/ProjectFNF/wiki/Setup-Workspace) - [Tips & Tricks](https://github.com/aflacc/ProjectFNF/wiki/Reccomended-Tips-to-modding-with-ProjectFNF) - [Features](https://github.com/aflacc/ProjectFNF/wiki/Disabling-and-Enabling-features) - [Assets](https://github.com/aflacc/ProjectFNF/wiki/Manipulating-Assets) - [Adding Poses](https://github.com/aflacc/ProjectFNF/wiki/Adding-poses-in-Songs) - [Adding Songs](https://github.com/aflacc/ProjectFNF/wiki/Adding-Songs) - [Healthbar Colors](https://github.com/aflacc/ProjectFNF/wiki/Custom-Healthbar-Colors) - [Discord RPC](https://github.com/aflacc/ProjectFNF/wiki/Modifying-the-Discord-RPC) - [~Cutscenes~](https://github.com/aflacc/ProjectFNF/wiki/Cutscenes)
 </center>
