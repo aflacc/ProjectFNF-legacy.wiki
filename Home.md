@@ -10,3 +10,4 @@ ProjectFNF is a small lightweight engine for Friday Night Funkin' built by Aflac
 - AI notes actually look like they are hit
 - Debug menu is easier to understand and more flexable
 - Unique Discord RPC
+- Cutscenes!!
