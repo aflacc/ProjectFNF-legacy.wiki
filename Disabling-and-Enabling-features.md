@@ -1,5 +1,3 @@
-## Notice: This is a feature that will be in `v0.1-c` and is currently not implemented in the latest version on the GitHub
-
 ProjectFNF has a configuration file that will be functional in `v0.1-c`. This config file (`config.hx`) is mod locked features that the user can not turn on or off. Before `v0.1-c`, you can find this config options located in their respective files. Some of these config options are as follows:
 
 `distortedIntro` (Bool) - Thorns in week 6 has a more distorted countdown than Roses or Senpai\
