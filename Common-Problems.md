@@ -4,9 +4,9 @@ Common Problems:
 
 Always check the command prompt for errors. It shows the line of missing brackets, commas, etc.
 
-Outdated Message - To remove the outdated message just go to TitleState.hx and change line 290 to call a different function ‘MainMenuState()’ instead of ‘OldMenuState()’. Example:![](https://lh6.googleusercontent.com/ri-M0MOTZQF-ucMQsxn4gr7820dgF8g0CSsllXe6Uh6JRkA-yU5Sy3hReN4Nd6rG7UzNhRP3EXzmbkBHgFOm97dqQWDCk0Yb6Lyx2c-CTM7-MsdZIeMMwxuj2IwcywadCirtQ_jt)
+(NOT ACTUALLY ACCURATE) Outdated Message - To remove the outdated message just go to TitleState.hx and change line 290 to call a different function ‘MainMenuState()’ instead of ‘OldMenuState()’. Example:![](https://lh6.googleusercontent.com/ri-M0MOTZQF-ucMQsxn4gr7820dgF8g0CSsllXe6Uh6JRkA-yU5Sy3hReN4Nd6rG7UzNhRP3EXzmbkBHgFOm97dqQWDCk0Yb6Lyx2c-CTM7-MsdZIeMMwxuj2IwcywadCirtQ_jt)
 
-Character is floating/sinking - Go to Playstate.hx and in line 540 you will find the enemy’s character's camera position and overall position. 
+(NOT ACUTUALLY ACCURATE) Character is floating/sinking - Go to Playstate.hx and in line 540 you will find the enemy’s character's camera position and overall position. 
 
 Go to the character position you want to change and modify the dad.y value if the character is the enemy. The same can be done to change the x axis if you want.
 
@@ -14,5 +14,5 @@ To change the boyfriend placement press ctrl+f, search boyfriend.x or .y and cha
 
 Adding to the number will make the character go lower and subtracting from it will make the character go higher.![](https://lh5.googleusercontent.com/GMBoi0TlFFJAzXHvfHPIQvYy5yyiUeVeJopVVRlqjMYlauO6xQV_xcqoGboRf8-PdiyxzMBmryFDPxxhGgxkdug9uF7HxB96tGExEnOu8QPf-PYC1XhgmBLPevfUTPmewFQTgbLV)
 
-Freeplay doesn’t work - Replace NGio.hx with [this file](https://gist.githubusercontent.com/jbmagination/caf9eb6a7ae8b415e8acd02962f851e1/raw/d76486854a7676a0ce16907dfa82bf804b155388/NGio.hx)
+(maker note - not sure if the file works or not) Freeplay doesn’t work - Replace NGio.hx with [this file](https://gist.githubusercontent.com/jbmagination/caf9eb6a7ae8b415e8acd02962f851e1/raw/d76486854a7676a0ce16907dfa82bf804b155388/NGio.hx)
 
