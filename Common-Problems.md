@@ -15,4 +15,5 @@ To change the boyfriend placement press ctrl+f, search boyfriend.x or .y and cha
 Adding to the number will make the character go lower and subtracting from it will make the character go higher.![](https://lh5.googleusercontent.com/GMBoi0TlFFJAzXHvfHPIQvYy5yyiUeVeJopVVRlqjMYlauO6xQV_xcqoGboRf8-PdiyxzMBmryFDPxxhGgxkdug9uF7HxB96tGExEnOu8QPf-PYC1XhgmBLPevfUTPmewFQTgbLV)
 
 (maker note - not sure if the file works or not) Freeplay doesn’t work - Replace NGio.hx with [this file](https://gist.githubusercontent.com/jbmagination/caf9eb6a7ae8b415e8acd02962f851e1/raw/d76486854a7676a0ce16907dfa82bf804b155388/NGio.hx)
+(engine maker note - yes you need to replace the NGio.hx file yeah thats what you have to do or freeplay will crash)
 
