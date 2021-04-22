@@ -13,6 +13,7 @@ ProjectFNF has a configuration file that will be functional in `v0.1-c`. This co
 `2` - Dad side only Colors\
 `3` - No Color\
 `enemyNoteFix` (Bool) - This basically fixes the second characters notes not lighting up and actually looks really good
+`Mod` (String) *v0.2 feature* Change the mod name that appears in the main menu
 
 
 
@@ -21,3 +22,4 @@ References:\
 `Bool`, or Boolean is a true or false variable. This can *only* be set to `True` or `False`\
 `Int`, or Integer is a number variable. Any letters in these kinds of values will result in an error.\
 `Array`, a list of values.\
+`String`, text like "Hello World" or "ProjectFNF is cool"
