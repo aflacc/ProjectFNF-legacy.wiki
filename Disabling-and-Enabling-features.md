@@ -12,8 +12,10 @@ ProjectFNF has a configuration file that will be functional in `v0.1-c`. This co
 `1` - Boyfriend side only Colors\
 `2` - Dad side only Colors\
 `3` - No Color\
-`enemyNoteFix` (Bool) - This basically fixes the second characters notes not lighting up and actually looks really good
-`Mod` (String) *v0.2 feature* Change the mod name that appears in the main menu
+`enemyNoteFix` (Bool) - This basically fixes the second characters notes not lighting up and actually looks really good\
+`Mod` (String) *v0.2 feature* Change the mod name that appears in the main menu\
+`SkipIntro` (Bool) *v0.2 feature* removes the you are using projectfnf thing.\
+`CacheSongs` (Bool) *v0.2 feature* changes if the songs in freeplay should be cached. This makes the first time loading the freeplay menu take longer but its seemless afterwards
 
 
 
