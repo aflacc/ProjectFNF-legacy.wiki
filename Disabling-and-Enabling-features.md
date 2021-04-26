@@ -17,6 +17,7 @@ ProjectFNF has a configuration file that will be functional in `v0.1-c`. This co
 `SkipIntro` (Bool) *v0.2 feature* removes the you are using projectfnf thing.\
 `CacheSongs` (Bool) *v0.2 feature* changes if the songs in freeplay should be cached. This makes the first time loading the freeplay menu take longer but its seemless afterwards
 
+as of `v0.2-a` a lot of these config options were removed leaving only `Mod`, `gfLimo`, `SkipIntro` and `CacheSongs`
 
 
 
