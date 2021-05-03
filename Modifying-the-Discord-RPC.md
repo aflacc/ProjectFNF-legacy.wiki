@@ -54,38 +54,38 @@ You can use the regular RPC for your mods. You can actually request an icon be a
 
 Some icons you can use currently are as follows:
 ### health icons
-`bf` boyfriends neutral icon
-`bfd` boyfriends danger icon
-`bfw` boyfriends winning icon
-`gf` girlfriends neutral icon'
-`dad` daddy dearests neutral icon
-`pico` pico
-`spooky` spooky boys icon`
-`skid` skid
-`pump` pump
-`monster`/`lemon` monster
-`mom` mom
-`parents`/`christmas` parents in week 5
-`pixelbf` week 6 boyfrien
-`senpai` senpai
-`senpaiangry` angry senpai
-`spirit` spirit
-`spiritpog` spirits winning icon
-`tankman` tankmans icon
-`placeholder` the "Face" icon
-`bf-car` oh no
-`mom-car` **oh no**
+- `bf` boyfriends neutral icon
+- `bfd` boyfriends danger icon
+- `bfw` boyfriends winning icon
+- `gf` girlfriends neutral icon'
+- `dad` daddy dearests neutral icon
+- `pico` pico
+- `spooky` spooky boys icon`
+- `skid` skid
+- `pump` pump
+- `monster`/`lemon` monster
+- `mom` mom
+- `parents`/`christmas` parents in week 5
+- `pixelbf` week 6 boyfrien
+- `senpai` senpai
+- `senpaiangry` angry senpai
+- `spirit` spirit
+- `spiritpog` spirits winning icon
+- `tankman` tankmans icon
+- `placeholder` the "Face" icon
+- `bf-car` oh no
+- `mom-car` **oh no**
 ### symbols
-`dead` bfs icon but its a skull
+- `dead` bfs icon but its a skull
 
 ### Mod Icons
-`crumb` catto! :>
-`whitty` whittys icon
-`ballistic` whitty ballistic icon
-`tricky` tricky clown man
-`aflac` aflac neutral icon
-`aflacangry` aflac angry icon
-`aflacpissed` aflac creative mode icon
-`ruv` russian man
+- `crumb` catto! :>
+- `whitty` whittys icon
+- `ballistic` whitty ballistic icon
+- `tricky` tricky clown man
+- `aflac` aflac neutral icon
+- `aflacangry` aflac angry icon
+- `aflacpissed` aflac creative mode icon
+- `ruv` russian man
 
 ### Community submitted icons
