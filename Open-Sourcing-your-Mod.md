@@ -19,8 +19,7 @@ There are a couple tips that you should follow when OS your mods and they can re
 - If your mod was made before this rule you don't have to update it to have source code **UNLESS** you update the mod after the new license.
 - Make sure to credit yourself in your code before OS-ing your files because there is still a chance people will try and steal it and take credit for it. You could even use an important variable thats named after you that upon removing would break the entire mod.
 
-# n
-injamuffins statement on the whole thing
+# ninjamuffins statement on the whole thing
 > > > > @ninjamuffin99 this doesn't grant any rights, so in effect just bans mods?
 > > > 
 > > > 
