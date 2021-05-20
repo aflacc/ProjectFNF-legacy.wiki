@@ -2,9 +2,12 @@ as of **May 15 2021**, ninjamuffin99 changed the Apache License to ask we open s
 
 Now, there are multiple methods to OS your mod.
 
-### Using Github (recommended method)
-If you forked the repository, meaning that your repository claims to be  directly from the engine, then you should be able to just upload your code to the repository (if you haven't already). Visual Studio Code has a github extension that can allow you to easily do this.
-If you didn't fork the repository and instead just downloaded the code and went off that, then don't worry. You can still use VSC to upload it to Github like the previous method. If you didn't you can just upload the files to Github manually which is a bit more tedious, but it gets the job done.
+### Using GitHub (recommended method)
+If you forked the repository, meaning that your repository claims to be directly from the engine, then you should be able to just upload your code to the repository (if you haven't already). Visual Studio Code has a GitHub extension that can allow you to easily do this.
+If you didn't fork the repository and instead just downloaded the code and went off that, then don't worry. You can still use VSCode to upload it to GitHub like the previous method. If you didn't you can just upload the files to GitHub manually which is a bit more tedious, but it gets the job done.
+
+### Just zip it together
+It is a perfectly valid way to distribute the source by simply copying it next to the binary, preferably in a folder named like `src` or `Source`. Since you will distribute it with some sort of compression (like zipping the folder) the size difference should be negligible.
 
 ### Using Google Drive
 If you don't want to use GitHub, you don't have to worry, because you can simply upload your files to Google Drive. This is not recommended because if I remember correctly, there is a maximum storage space you can have per Google account and the SC is very big in file size. It is also recommended to not leave the export folder in because it just takes up space that isn't needed to be.
