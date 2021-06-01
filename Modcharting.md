@@ -11,7 +11,8 @@ For now, it can only be done in the game, but later on, you will be able to drag
 ## Starting out
 To start, go to line 1187 of PlayState.hx. Go to the end of the line and press enter. Whatever you write here will be run right after "GO!" is heard, and the song starts.
 So, if we wanted to make the notes circle around, we would put:
-```for (note in 0...strumLineNotes.members.length) {
+```
+for (note in 0...strumLineNotes.members.length) {
       ModCharts.circleLoop(strumLineNotes.members[note], 100, 3);
 }
 ```
