@@ -1,7 +1,7 @@
 ## Wiki Pages
 
 [Home](https://github.com/aflacc/ProjectFNF/wiki) - [Setup](https://github.com/aflacc/ProjectFNF/wiki/Setup-Workspace) - [Tips & Tricks](https://github.com/aflacc/ProjectFNF/wiki/Reccomended-Tips-to-modding-with-ProjectFNF) - [Common Problems](https://github.com/aflacc/ProjectFNF/wiki/Common-Problems) - [Features](https://github.com/aflacc/ProjectFNF/wiki/Disabling-and-Enabling-features) - [Modcharting](https://github.com/aflacc/ProjectFNF/wiki/Modcharting) - [Assets](https://github.com/aflacc/ProjectFNF/wiki/Manipulating-Assets) - [Adding Poses](https://github.com/aflacc/ProjectFNF/wiki/Adding-poses-in-Songs) - [Adding Songs](https://github.com/aflacc/ProjectFNF/wiki/Adding-Songs) - [Adding Custom Weeks](https://github.com/aflacc/ProjectFNF/wiki/Adding-Custom-Weeks) - [Adding Custom Characters](https://github.com/aflacc/ProjectFNF/wiki/Adding-Custom-Characters) - [Healthbar Colors](https://github.com/aflacc/ProjectFNF/wiki/Custom-Healthbar-Colors) - [Discord RPC](https://github.com/aflacc/ProjectFNF/wiki/Modifying-the-Discord-RPC) - [~Cutscenes~](https://github.com/aflacc/ProjectFNF/wiki/Cutscenes)
-*** 
-[New Page](https://github.com/aflacc/ProjectFNF/wiki/_new)
+
+[+New Page](https://github.com/aflacc/ProjectFNF/wiki/_new)
 ***
 # [![Discord](https://img.shields.io/discord/826580018346852372?color=7289da&icon=discord&label=Discord&logoColor=%234e5d94&style=for-the-badge&icon=disc)](https://discord.gg/fmxuXhRqMU) 
