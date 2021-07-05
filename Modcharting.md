@@ -9,7 +9,7 @@ Recently, custom modcharting code was added to projectFNF. This modcharting is v
 For now, it can only be done in the game, but later on, you will be able to drag and drop custom modcharts.
 
 ## Starting out
-To start, go to line 1187 of PlayState.hx. Go to the end of the line and press enter. Whatever you write here will be run right after "GO!" is heard, and the song starts.
+To start, go to any song you want, in preload/data. for example, preload/data/bopeebo.
 So, if we wanted to make the notes circle around, we would put:
 ```
 for (note in 0...strumLineNotes.members.length) {
