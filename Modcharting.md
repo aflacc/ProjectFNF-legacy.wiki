@@ -2,24 +2,15 @@
 
 _Written by MagnusStrom, I'm new to wiki writing pls don't bully me_
 
-Recently, custom modcharting code was added to projectFNF. This modcharting is very different to Kade Engines, and relies on more source code in the game.
+Recently, custom modcharting code was added to projectFNF. 
 
 **MODCHARTING IS CONSTANTLY CHANGED, THIS WIKI WILL BE UPDATED.**
 
-For now, it can only be done in the game, but later on, you will be able to drag and drop custom modcharts.
-
 ## Starting out
-To start, go to any song you want, in preload/data. for example, preload/data/bopeebo.
-So, if we wanted to make the notes circle around, we would put:
-```
-for (note in 0...strumLineNotes.members.length) {
-      ModCharts.circleLoop(strumLineNotes.members[note], 100, 3);
-}
-```
-Now, what this will do is loop through all the strum line notes(the notes at the top of the screen that when you press they light up) and spin them, at 100 radius and at 500 speed. Compile and play any song.
+To start, go to any song you want, in preload/data. for example, preload/data/bopeebo. 
+Then, create a new file with the name of your song in the folder, plus .mc(modchart).
 
-Now, you should see the arrows spinning, and the notes tracking onto them. However, you should notice that sometimes, The music does not sync up at the time the notes hit the arrows, so you have to rely on the music more than your eyes. This is an issue with the **Strum line**, where the notes are checked. At this moment, the strum line is not synced up with the arrows, but this is fixable.
+Congrats, you have just made your very first mod chart! But theres. nothing in it. 
 
-Go to line 204, or wherever the create function is, and press enter. copy paste `ModCharts.autoStrum = true;` at the new line, and recompile.
+To make a modchart, you'll need atleast basic haxe knowledge. An example for a modchart can be found at the top of the directory, named modchartexample.mc. Features will be added here soon.
 
-Congrats, you have just made your very first mod chart!
