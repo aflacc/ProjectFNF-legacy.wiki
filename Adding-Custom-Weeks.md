@@ -6,7 +6,8 @@ Open source folder
 Open StoryMenuState.hx
 
 Add a new line to weekData with the songs you want and don't forget to put a comma after last week line if you added the week after it because only the last line shouldnt have a comma. Example:
-![](https://lh3.googleusercontent.com/AtY3shiWI3Mg7R1dXUB7giP0PBAEqiAC3C9uaXY7Fsw29625XsxuqhBugja2s0iaPz1P91akL3XeXzXgNw68lAtT4HMcJe_unT-2ZQE)
+
+![](https://i.ibb.co/yF3hYfQ/image.png)
     
 Add another true to weekUnlocked and don't forget the comma again.
 
